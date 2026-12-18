@@ -1,6 +1,14 @@
 # Colourblind-glasses
 My file for colourblindness glasses:
 
+Schematic:
+<img width="838" height="524" alt="image" src="https://github.com/user-attachments/assets/0d47b18c-e0a7-40c6-a22c-4f67b7ff0d4d" />
+
+
+PCB:
+<img width="1648" height="825" alt="image" src="https://github.com/user-attachments/assets/afac2fc2-1354-44b5-896f-a30f0d4fa367" />
+
+
 I want to make something clearly: I actually do not plan on building this. This is my first time experience any large project like that, so I purely just want some coins and credit. But nontheless, I have still put endless ammounts of effort into this project.
 
 I will have 2 ways to build this:
@@ -91,7 +99,6 @@ Our final idea is more ambitious. Since we have so many different usages, what i
 
 <img width="807" height="467" alt="image" src="https://github.com/user-attachments/assets/88cb426c-35fa-4475-8840-0454e2560ea4" />
 
-<img width="1503" height="747" alt="image" src="https://github.com/user-attachments/assets/9ab336c2-8d19-49c9-b006-97c95e809eb4" />
 
 
 
