@@ -11,6 +11,8 @@ PCB:
 
 I want to make something clearly: I actually do not plan on building this. This is my first time experience any large project like that, so I purely just want some coins and credit. But nontheless, I have still put endless ammounts of effort into this project.
 
+Please upgrade me to Tier 2 - see my extra journal entries in the journal entries file!
+
 I will have 2 ways to build this:
  1. Having a PCB layout, probably on the bridge or on the sides, having all the components
  2. Using already manufactored parts for raspberry pi (see below)
