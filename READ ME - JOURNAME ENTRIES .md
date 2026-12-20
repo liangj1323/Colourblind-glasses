@@ -93,3 +93,5 @@ Now I just recorded my final reel for this project (hopefully)
 This is also not the end, a few more tasks:
 
 Added the gerber files onto the git by exporting them
+
+Added code on to the github repo
