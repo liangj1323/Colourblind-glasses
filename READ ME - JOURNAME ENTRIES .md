@@ -4,14 +4,6 @@ My journal entries on Half Life might be a bit undescriptive --> If you return t
 Note: can you grant Tier 2 for me? Thx!
 
 
-LIBRARY:
-Journal 1 - 20/12/26 - 0.4h                  Line 15 - 48   
-
-
-
-
-
-
 DATE: 20/12/26          TIME: 0.4h
 Today I checked over the schematic and the PCB once again. I ran the DRC and the ERC again.
 
