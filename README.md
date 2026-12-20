@@ -1,6 +1,8 @@
 # Colourblind-glasses
 My file for colourblindness glasses:
 
+CODE IS NOT MINE - BUT A FRIENDS THAT I HAVE CHECKED - 
+
 Schematic:
 <img width="838" height="524" alt="image" src="https://github.com/user-attachments/assets/0d47b18c-e0a7-40c6-a22c-4f67b7ff0d4d" />
 
