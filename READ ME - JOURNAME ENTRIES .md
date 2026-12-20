@@ -49,7 +49,7 @@ Running ERC after fixing these gave no more errors - yay!
 
 
 
-DATE: 20/12/26          TIME:
+DATE: 20/12/26          TIME: 1.2h
 I quickly finished my BOM with a custom PCB and since its been a long time changed everything with the newest prices and checkout trolley photos needed for the submission proccess.
 
 When I got to the PCB, I realised that it would be a LOT more expensive since it was like 100cm2 So I redid the PCB - YES! I resized everything so that it fit in something smaller. It was not very fun since a lot of them disconnected. When reconnecting the new ones I realised that this specific line had no way to go in and could not go on the back. So I had to delete another one (super hard, by the way, since PCBjam is not a good website) and change that to be a back plate. I recently switched to ZiroEDA, another online platform for my week 3 project and when you were wiring everything would light up but in PCBjam it doesn't, making this process extremely hard. I eventually did it though!
@@ -91,3 +91,5 @@ I checked everything on my BOM - I changed the Pi to be bought locally since tha
 Now I just recorded my final reel for this project (hopefully) 
 
 This is also not the end, a few more tasks:
+
+Added the gerber files onto the git by exporting them
