@@ -3,6 +3,8 @@ My file for colourblindness glasses:
 
 CODE IS NOT MINE - BUT A FRIENDS THAT I HAVE CHECKED - 
 
+Can also been seen here: https://colab.research.google.com/drive/139fpLra0ectQfEuSYaHzTQWs198vvTbL
+
 Schematic:
 <img width="838" height="524" alt="image" src="https://github.com/user-attachments/assets/0d47b18c-e0a7-40c6-a22c-4f67b7ff0d4d" />
 
