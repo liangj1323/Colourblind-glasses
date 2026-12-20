@@ -1,0 +1,48 @@
+BOM:
+
+Part: Raspberry Pi 0 2W
+Description: Mainboard (bought locally - link still provided)
+QTY: 1
+UNIT: $19.60
+TOTAL: $19.60
+Vendor: Raspberry Pi Cambridge
+Link: https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/
+
+
+Part: OLED display
+Description: Transparent display to display the altered display
+QTY: 2
+UNIT: $42.02
+TOTAL: $84.04
+Vendor: The Pi hut
+Link: https://thepihut.com/products/fermion-1-51-oled-transparent-display-with-converter?srsltid=AYCX9vLeAmUNQSqhrMI9FyGJIpJuzHvdohAVlNL3h4VUXXAPS1bg7T_s
+
+
+Part: Raspberry Pi Camera Module 3 Wide
+Description: The camera modules to see stuff
+QTY: 2
+UNIT: $42.15
+TOTAL: $84.30
+Vendor: PIMORONI
+Link: https://shop.pimoroni.com/products/raspberry-pi-camera-module-3?variant=40448391807059
+
+
+Part: Frame
+Description: A frame to hold everything - can also be 3D printed
+QTY: 1
+UNIT: $0.10
+TOTAL: $0.10
+Vendor: 3D printer/printing legion
+
+
+Part: Custom PCB for the coulourblind glasses
+Description: The 2nd way in which I want to make it (price inc. shipping)
+QTY: 1
+UNIT: $9.57
+TOTAL: $9.57
+Vendor: PCBway
+Link: https://www.pcbway.com/orderonline.aspx
+
+TAX & SHIPPING: $7.97
+
+TOTAL: $205.58
