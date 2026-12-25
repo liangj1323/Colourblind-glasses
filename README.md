@@ -1,4 +1,8 @@
 # Colourblind-glasses
+THIS PROJECT IS NOT FINISHED, BUT MY DEADLINE IS HERE...
+PLEASE, INSTEAD OF RETURNING OR REJECTING PUT IT ON THE SIDE AND PLEASE JUST REVIEW IT LATER, I BASICALLY HAVE TO REDO MOST OF IT SO GIVE ME SOME MORE TIME.... please.. thank you - i am not trying to farm time, I am just really busy with all the xmas arrangements
+
+
 My file for colourblindness glasses:
 
 CODE IS NOT MINE - BUT A FRIENDS THAT I HAVE CHECKED - 
